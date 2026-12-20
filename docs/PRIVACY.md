@@ -37,3 +37,7 @@
 ## 发布保护
 
 仓库的 `.gitignore` 与 `scripts/privacy_audit.sh` 会拒绝个人词典、学习数据库、缓存、同步目录、安装标识、构建产物和本机路径。GitHub Actions 会重复执行相同检查。
+
+---
+
+本文的原创说明文字采用 [MITNC-1.0](MITNC.md)，项目代码、配置和词库仍遵循 [GPL-3.0](../LICENSE)。

@@ -88,4 +88,8 @@ bash rime-install iDvel/rime-ice:others/recipes/grammar:schema=rime_ice
 
 “对标微软拼音/搜狗输入法”仅描述交互体验目标。本项目与 Microsoft、搜狗、Rime 或雾凇拼音维护者不存在隶属或背书关系；相关商标归各自权利人所有。
 
-本项目基于并依赖多个开源项目，采用 GPL-3.0 许可证。详见 [第三方说明](THIRD_PARTY_NOTICES.md)。
+## 许可证
+
+项目代码、配置和词库继续遵循 [GPL-3.0](LICENSE)，上游项目与来源见[第三方说明](THIRD_PARTY_NOTICES.md)。
+
+本 README 和[隐私说明](docs/PRIVACY.md) 中独立撰写的原创说明文字采用 [MITNC-1.0](docs/MITNC.md)。该许可不适用于代码、命令示例、配置、词库或第三方内容。
